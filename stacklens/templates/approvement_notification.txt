@@ -1,0 +1,7 @@
+Hello {{name}},
+
+Your account at {{sitename}} (An Stacklens Logbook) has been approved.
+
+You can log in here: {{url}}
+
+Cheers!

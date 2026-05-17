@@ -1,0 +1,106 @@
+/* Stacklens Theme */
+
+div.CodeMirror.cm-s-stacklens.CodeMirror-wrap,
+div.CodeMirror.cm-s-stacklens.CodeMirror-wrap.CodeMirror.focused {
+height:calc(100vh - 8rem);
+}
+
+/* based upon idea.css */
+.cm-s-stacklens span.cm-meta { color: #808000; }
+.cm-s-stacklens span.cm-number { color: #0000FF; }
+.cm-s-stacklens span.cm-header,
+.cm-s-stacklens span.cm-keyword { line-height: 1em; font-weight: bold; color: #000080; }
+.cm-s-stacklens span.cm-atom { font-weight: bold; color: #000080; }
+.cm-s-stacklens span.cm-def { color: #000000; }
+.cm-s-stacklens span.cm-variable { color: #730; }
+.cm-s-stacklens span.cm-variable-2 { color: #a074c4; }
+.cm-s-stacklens span.cm-variable-3,
+.cm-s-stacklens span.cm-type { color: #b11; }
+.cm-s-stacklens span.cm-property { color: black; }
+.cm-s-stacklens span.cm-operator { color: black; }
+.cm-s-stacklens span.cm-comment { color: #808080; }
+.cm-s-stacklens span.cm-string { color: #f99b15; }
+.cm-s-stacklens span.cm-string-2 { color: #008000; }
+.cm-s-stacklens span.cm-qualifier { color: #555; }
+.cm-s-stacklens span.cm-error { color: #FF0000; }
+.cm-s-stacklens span.cm-attribute { color: #0000FF; }
+.cm-s-stacklens span.cm-tag { color: #000080; }
+.cm-s-stacklens span.cm-quote { color: #2b4; }
+.cm-s-stacklens span.cm-url { color: #f99b15; }
+.cm-s-stacklens span.cm-link { color: #1890ff; text-decoration: none; }
+.cm-s-stacklens .CodeMirror-activeline-background { background: #FFFAE3; }
+
+.cm-s-stacklens span.cm-builtin { color: #30a; }
+.cm-s-stacklens span.cm-bracket { color: #cc7; }
+.cm-s-stacklens  { font-family: Consolas, Menlo, Monaco, Lucida Console, Liberation Mono, DejaVu Sans Mono, Bitstream Vera Sans Mono, Courier New, monospace, serif;}
+
+
+.cm-s-stacklens .CodeMirror-matchingbracket { outline:1px solid grey; color:black !important; }
+
+.CodeMirror-hints.stacklens {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+  color: #616569;
+  background-color: #ebf3fd !important;
+}
+
+.CodeMirror-hints.stacklens .CodeMirror-hint-active {
+  background-color: #a2b8c9 !important;
+  color: #5c6065 !important;
+}
+
+/* Based on arcticicestudio's Nord theme */
+/* https://github.com/arcticicestudio/nord */
+
+.dark-mode .cm-s-stacklens.CodeMirror { background: #25282c; /*#2e3440;*/ color: #d8dee9; }
+.dark-mode .cm-s-stacklens div.CodeMirror-selected { background: #434c5e; }
+.dark-mode .cm-s-stacklens .CodeMirror-line::selection,
+.dark-mode .cm-s-stacklens .CodeMirror-line > span::selection,
+.dark-mode .cm-s-stacklens .CodeMirror-line > span > span::selection { background: #3b4252; }
+.dark-mode .cm-s-stacklens .CodeMirror-line::-moz-selection,
+.dark-mode .cm-s-stacklens .CodeMirror-line > span::-moz-selection,
+.dark-mode .cm-s-stacklens .CodeMirror-line > span > span::-moz-selection { background: #3b4252; }
+.dark-mode .cm-s-stacklens .CodeMirror-gutters { background: #25282c; /*#2e3440;*/ border-right: 1px solid #4c566a; }
+.dark-mode .cm-s-stacklens .CodeMirror-guttermarker { color: #4c566a; }
+.dark-mode .cm-s-stacklens .CodeMirror-guttermarker-subtle { color: #4c566a; }
+.dark-mode .cm-s-stacklens .CodeMirror-linenumber { color: #4c566a; }
+.dark-mode .cm-s-stacklens .CodeMirror-cursor { border-left: 1px solid #f8f8f0; }
+
+.dark-mode .cm-s-stacklens span.cm-comment { color: #6BBAFF; }
+.dark-mode .cm-s-stacklens span.cm-atom { color: #b48ead; }
+.dark-mode .cm-s-stacklens span.cm-number { color: #b48ead; }
+
+.dark-mode .cm-s-stacklens span.cm-comment.cm-attribute { color: #97b757; }
+.dark-mode .cm-s-stacklens span.cm-comment.cm-def { color: #bc9262; }
+.dark-mode .cm-s-stacklens span.cm-comment.cm-tag { color: #bc6283; }
+.dark-mode .cm-s-stacklens span.cm-comment.cm-type { color: #5998a6; }
+
+.dark-mode .cm-s-stacklens span.cm-property, .cm-s-stacklens span.cm-attribute { color: #8FBCBB; }
+.dark-mode .cm-s-stacklens span.cm-operator,
+.dark-mode .cm-s-stacklens span.cm-keyword { color: #81A1C1; }
+.dark-mode .cm-s-stacklens span.cm-builtin { color: #81A1C1; }
+.dark-mode .cm-s-stacklens span.cm-string { color: #A3BE8C; }
+
+.dark-mode .cm-s-stacklens span.cm-variable { color: #d8dee9; }
+.dark-mode .cm-s-stacklens span.cm-variable-2 { color: #bf616a; }
+.dark-mode .cm-s-stacklens span.cm-variable-3,
+.dark-mode .cm-s-stacklens span.cm-type { color: #d8dee9; }
+.dark-mode .cm-s-stacklens span.cm-def { color: #8FBCBB; }
+.dark-mode .cm-s-stacklens span.cm-bracket { color: #81A1C1; }
+.dark-mode .cm-s-stacklens span.cm-tag { color: #bf616a; }
+.dark-mode .cm-s-stacklens span.cm-header { color: #b48ead; }
+.dark-mode .cm-s-stacklens span.cm-url { color: #A3BE8C; }
+.dark-mode .cm-s-stacklens span.cm-link { color: #1890ff; }
+.dark-mode .cm-s-stacklens span.cm-error { background: #bf616a; color: #f8f8f0; }
+
+.dark-mode .cm-s-stacklens .CodeMirror-activeline-background { background: #3b4252; }
+.dark-mode .cm-s-stacklens .CodeMirror-matchingbracket {
+  text-decoration: underline;
+  color: white !important;
+}
+
+/* fix fore resizing the window while editing/previewing */
+div.CodeMirror.cm-s-stacklens.CodeMirror-wrap,
+div.CodeMirror.cm-s-stacklens.CodeMirror-wrap.CodeMirror.focused {
+  height: calc(100vh - 8rem);
+  min-height: calc(100vh - 8rem);
+}

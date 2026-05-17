@@ -1,0 +1,4 @@
+# include templates and static files in the package
+recursive-include stacklens/templates *
+recursive-include stacklens/static *
+include stacklens/*.md
